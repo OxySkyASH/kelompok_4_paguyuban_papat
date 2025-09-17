@@ -1,0 +1,30 @@
+{
+  "teamName": "Paguyuban Papat",
+  "members": [
+    {
+      "name": "Ahmad",
+      "role": "Ketua",
+      "description": "Memimpin kelompok."
+    },
+    {
+      "name": "Alwan",
+      "role": "Anggota",
+      "description": "Bertanggung jawab membeli domain."
+    },
+    {
+      "name": "Fildan",
+      "role": "Anggota",
+      "description": "Sebatas anggota."
+    },
+    {
+      "name": "Fatur",
+      "role": "Anggota",
+      "description": "Sebatas anggota."
+    },
+    {
+      "name": "Zelika",
+      "role": "Anggota",
+      "description": "Sebatas anggota."
+    }
+  ]
+}
